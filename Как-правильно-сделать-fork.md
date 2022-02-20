@@ -4,7 +4,7 @@
 1. Откройте https://github.com/thmoon-team/IU5-iOS-2022
 2. 
 ![image](https://user-images.githubusercontent.com/26798867/154855239-76c250b6-0465-402d-a18f-b62e2605639e.png)
-Нажмите на кнопку Fork
+Нажмите на кнопку Fork   
 3. После того как форк будет завершен откроется репозиторий в вашем окружении
 4. Склонируйте репозиторий из вашего окружения через `git clone <ссылка на репозиторий в вашем окружении>`
 5. После клонирования исполните команду `git remote add upstream https://github.com/thmoon-team/IU5-iOS-2022.git`
